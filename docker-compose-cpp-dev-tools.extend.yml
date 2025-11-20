@@ -29,8 +29,8 @@ services:
       - ./cpp-dev-tools/.devcontainer/.profile:/home/backend/.profile
 
       # ========== Git Config ==========
-      - ~/.gitconfig:/home/backend/.gitconfig:ro
-      - ~/.git-credentials:/home/backend/.git-credentials:ro
+     # - ~/.gitconfig:/home/backend/.gitconfig:ro
+     # - ~/.git-credentials:/home/backend/.git-credentials:ro
 
     # ========== Extended Ports ==========
     ports:
